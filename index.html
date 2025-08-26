@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flex Layout</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: white;
+    }
+
+    .navbar, .footer {
+      display: flex;
+      justify-content: space-around;
+      padding: 20px;
+      font-weight: bold;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: bold;
+      margin: 40px 0 20px;
+    }
+
+    .content {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      margin-bottom: 40px;
+    }
+
+    .box {
+      background-color: red;
+      width: 200px;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div>Logo</div>
+    <div>navbar</div>
+    <div>navbar</div>
+    <div>navbar</div>
+    <div>navbar</div>
+    <div>navbar</div>
+    <div>navbar</div>
+  </div>
+
+  <!-- Section -->
+  <div class="section-title">1-Section</div>
+
+  <!-- Left and Right Content -->
+  <div class="content">
+    <div class="box">Left</div>
+    <div class="box">Right</div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <div>Logo</div>
+    <div>footer</div>
+    <div>footer</div>
+    <div>footer</div>
+    <div>footer</div>
+    <div>footer</div>
+    <div>footer</div>
+  </div>
+
+</body>
+</html>
